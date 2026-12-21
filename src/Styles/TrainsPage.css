@@ -1,0 +1,233 @@
+.journey-search {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto 24px;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--color-surface), var(--color-hills-soft));
+  align-items: end;
+}
+
+.journey-search .form-group {
+  margin: 0;
+}
+
+.journey-search .button {
+  min-height: 44px;
+}
+
+.train-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 900px;
+  margin: 0 auto 24px;
+}
+
+.train-filter-rose:not(.button-secondary) {
+  background: var(--color-rose);
+}
+
+.train-filter-hills:not(.button-secondary),
+.train-filter-hills.button-secondary:hover {
+  border-color: var(--color-hills);
+  background: var(--color-hills);
+  color: #fff;
+}
+
+.train-filter-rivers:not(.button-secondary),
+.train-filter-rivers.button-secondary:hover {
+  border-color: var(--color-rivers);
+  background: var(--color-rivers);
+  color: #fff;
+}
+
+.train-filter-land:not(.button-secondary),
+.train-filter-land.button-secondary:hover {
+  border-color: var(--color-land);
+  background: var(--color-land);
+  color: #fff;
+}
+
+.train-filter-desert:not(.button-secondary),
+.train-filter-desert.button-secondary:hover {
+  border-color: var(--color-desert);
+  background: var(--color-desert);
+  color: #fff;
+}
+
+.train-filter-hills.button-secondary {
+  border-color: var(--color-hills);
+  color: var(--color-hills);
+}
+
+.train-filter-rivers.button-secondary {
+  border-color: var(--color-rivers);
+  color: var(--color-rivers);
+}
+
+.train-filter-land.button-secondary {
+  border-color: var(--color-land);
+  color: var(--color-land);
+}
+
+.train-filter-desert.button-secondary {
+  border-color: var(--color-desert);
+  color: var(--color-desert);
+}
+
+.train-list {
+  display: grid;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.train-card {
+  padding: 22px;
+}
+
+.train-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.train-header h2 {
+  color: var(--color-ocean);
+  font-size: 1.2rem;
+}
+
+.route-badge {
+  padding: 5px 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 999px;
+  background: var(--color-ocean-soft);
+  color: var(--color-ocean);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.train-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.train-meta strong {
+  color: var(--color-text);
+}
+
+.sold-out {
+  color: var(--color-error);
+}
+
+.book-button {
+  min-height: 34px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+}
+
+.train-name-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.train-details-button {
+  margin-bottom: 16px;
+}
+
+.route-stops {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+
+.route-stops span {
+  padding: 4px 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface-soft);
+}
+
+.coach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.coach-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-land-soft);
+}
+
+.coach-card > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.coach-card > div:last-of-type {
+  text-align: right;
+}
+
+.coach-card .button,
+.coach-card .sold-out {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.empty-state {
+  padding: 48px 20px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.empty-state-icon {
+  margin-bottom: 12px;
+  font-size: 2.5rem;
+}
+
+@media (max-width: 760px) {
+  .journey-search,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .train-card {
+    padding: 16px;
+  }
+
+  .train-header {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .book-button {
+    min-width: 100px;
+  }
+}

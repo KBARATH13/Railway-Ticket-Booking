@@ -1,0 +1,122 @@
+.button,
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 20px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-hills);
+  color: #fff;
+  font: inherit;
+  font-weight: 750;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover,
+.button-link:hover {
+  background: var(--color-land);
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  filter: grayscale(0.55);
+  opacity: 0.65;
+  transform: none;
+}
+
+.button-secondary {
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface);
+  color: var(--color-ocean);
+}
+
+.button-secondary:hover {
+  background: var(--color-hills-soft);
+}
+
+.surface-card {
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-surface);
+  box-shadow: 0 14px 36px rgb(102 128 106 / 10%);
+}
+
+.form-control {
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 13px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: var(--color-text);
+  font: inherit;
+}
+
+.form-control:focus {
+  border-color: var(--color-rivers);
+  box-shadow: 0 0 0 3px rgb(92 127 163 / 14%);
+}
+
+.form-control::placeholder {
+  color: var(--color-text-muted);
+}
+
+.form-group {
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.page-heading {
+  margin: 0 0 24px;
+  color: var(--color-ocean);
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  text-align: center;
+}
+
+.feedback {
+  margin: 0 0 16px;
+  padding: 11px 13px;
+  border: 1px solid var(--color-error-border);
+  border-radius: 9px;
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.feedback-success {
+  border-color: var(--color-success-border);
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.loading-state {
+  padding: 48px 20px;
+  color: var(--color-hills);
+  text-align: center;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

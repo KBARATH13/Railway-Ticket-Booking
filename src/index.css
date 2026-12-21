@@ -1,0 +1,87 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #23362f;
+  background: var(--color-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+  --color-page: #f7f5ec;
+  --color-page-blush: #eee9d5;
+  --color-surface: #fffdf7;
+  --color-surface-soft: #eff3e8;
+  --color-border: #d6dcc9;
+  --color-border-strong: #bcc7a9;
+  --color-text: #23362f;
+  --color-text-muted: #66776e;
+  --color-navy: #183153;
+  --color-navy-hover: #526858;
+  --color-navy-soft: #edf3ed;
+  --color-rose: #a44861;
+  --color-hills: #66806a;
+  --color-hills-soft: #edf3ed;
+  --color-rivers: #5c7fa3;
+  --color-rivers-soft: #edf3f8;
+  --color-land: #7a8b55;
+  --color-land-soft: #f1f3e8;
+  --color-desert: #c79a62;
+  --color-desert-soft: #faf3e8;
+  --color-ocean: #183153;
+  --color-ocean-soft: #eaf0f7;
+  --color-success: #66806a;
+  --color-success-bg: #edf3ed;
+  --color-success-border: #b8c8b6;
+  --color-error: #8c2940;
+  --color-error-bg: #fcebed;
+  --color-error-border: #e6b7c0;
+  --color-warning: #7a4b0c;
+  --color-warning-bg: #fff4df;
+  --color-warning-border: #ebd297;
+  --color-seat-available: #edf3f8;
+  --color-seat-booked: #f4dfd3;
+  --color-seat-own: #dce8da;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-page);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 4% 8%, rgb(102 128 106 / 16%), transparent 31rem),
+    radial-gradient(ellipse at 96% 12%, rgb(92 127 163 / 15%), transparent 27rem),
+    radial-gradient(ellipse at 76% 96%, rgb(199 154 98 / 13%), transparent 31rem),
+    linear-gradient(135deg, #fffdf7 0%, var(--color-page) 58%, var(--color-page-blush) 100%);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgb(102 128 106 / 22%);
+}

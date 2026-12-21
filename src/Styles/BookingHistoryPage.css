@@ -1,0 +1,104 @@
+.history-container {
+  width: 100%;
+}
+
+.booking-list {
+  display: grid;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.booking-card {
+  padding: 22px;
+}
+
+.booking-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.booking-train-name {
+  color: var(--color-ocean);
+  font-size: 1.2rem;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border: 1px solid var(--color-success-border);
+  border-radius: 999px;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.booking-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.detail-item {
+  padding: 12px;
+  border-left: 3px solid var(--color-hills);
+  border-radius: 6px;
+  background: var(--color-surface);
+}
+
+.detail-label {
+  margin-bottom: 5px;
+  color: var(--color-text-muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.detail-value {
+  color: var(--color-text);
+  font-size: 0.87rem;
+  overflow-wrap: anywhere;
+}
+
+.passengers-list {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--color-surface);
+}
+
+.passenger-item {
+  padding: 5px 0;
+  color: var(--color-text);
+  font-size: 0.85rem;
+}
+
+.empty-state {
+  padding: 48px 20px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.empty-state-icon {
+  margin-bottom: 12px;
+  font-size: 2.5rem;
+}
+
+.empty-state .button,
+.empty-state .button-link {
+  margin-top: 18px;
+}
+
+@media (max-width: 760px) {
+  .booking-card {
+    padding: 16px;
+  }
+
+  .booking-header {
+    flex-direction: column;
+    gap: 9px;
+  }
+}

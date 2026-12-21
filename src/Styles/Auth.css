@@ -1,0 +1,37 @@
+.auth-card {
+  width: min(100%, 430px);
+  margin: 12px auto;
+  padding: 32px;
+}
+
+.auth-card .page-heading {
+  margin-bottom: 24px;
+  font-size: 1.55rem;
+}
+
+.auth-card .button {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.auth-switch {
+  margin-top: 18px;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.text-link {
+  color: var(--color-rose);
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  .auth-card {
+    padding: 22px 18px;
+  }
+}
